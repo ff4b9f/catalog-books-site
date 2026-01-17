@@ -16,7 +16,7 @@ const products = [
     title: "The Book of Bill",
     price: 26.99,
     inStock: false,
-    description: "For all of you still living in the world of Gravity Falls, Alex Hirsch has brought back his most nefarious of villains – Bill. The Book of Bill is Bill's chance to tell his story, from his evil origin to an interactive array of puzzles and ciphers, all brought to you by the mastermind himself.",
+    description: "The Book of Bill brings back Gravity Falls’ most infamous villain. Bill Cipher reveals his origins through dark humor, puzzles, and cryptic secrets—straight from the mastermind himself.",
     isTop: false,
     author: "Hyperion Avenue Books",
     genre: "Sci-Fi",
@@ -97,27 +97,27 @@ const products = [
   },
   {
     id: 9,
-    title: "Diary of a Wimpy Kid: Rodrick rules",
-    price: 5.21,
+    title: "Adventure Time. Volume 1",
+    price: 8.42,
     inStock: true,
-    description: "Greg’s older brother Rodrick knows a humiliating secret and uses it against him, leading to chaos as Greg tries to deal with school, family, and rivalry.",
+    description: "A deluxe oversized hardcover edition of Adventure Time! Join Finn and Jake on an exciting time-travel adventure to the future with Princess Bubblegum’s time machine. A must-have for fans of all ages :)",
     isTop: false,
-    author: "Jeff Kinney",
-    genre: "Young Adult Fiction",
-    ageRating: "8+",
-    image: "diary2.jfif"
+    author: "Ryan North",
+    genre: "Fantasy",
+    ageRating: "9+",
+    image: "adv.jpg"
   },
   {
     id: 10,
-    title: "Diary of a Wimpy Kid: The Last Straw",
-    price: 5.21,
+    title: "Adventure Time. Volume 2",
+    price: 7.88,
     inStock: true,
-    description: "Greg’s father tries to “toughen him up” with sports and activities, and Greg must find a way to avoid being sent to military school.",
+    description: "The all-ages hit of the year is back with a new volume collecting even more algebraic adventures! What happens when Finn the human and Jake the dog get a hold of Princess Bubblegum’s time machine and travel to go to the future? Find out in this",
     isTop: false,
-    author: "Jeff Kinney",
-    genre: "Young Adult Fiction",
-    ageRating: "8+",
-    image: "diary3.jfif"
+    author: "Ryan North",
+    genre: "Fantasy",
+    ageRating: "9+",
+    image: "advv.jpg"
   }
 ];
 
@@ -162,7 +162,7 @@ function saveCart(){
 
 //Оновлення числа товарів в кошику
 function updateCartCount() {
-	cartInfo.textContent = `Товарів у кошику: ${cart.length}`;
+	cartInfo.textContent = `Books in the cart: ${cart.length}`;
 
 }
 
@@ -225,9 +225,9 @@ function filterAndRender(){
 
 
 	if (filteredProducts.length > 0) {
-		resultsInfo.textContent = `Знайдено товарів: ${filteredProducts.length}`;
+		resultsInfo.textContent = `Books found: ${filteredProducts.length}`;
 	} else {
-		resultsInfo.textContent = "За вашим запитом товарів не знайдено";
+		resultsInfo.textContent = "Nothing was found for your request!";
 	}
 
 
