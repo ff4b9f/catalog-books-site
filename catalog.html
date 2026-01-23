@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+	<header>
+		<h1>Book catalog</h1>
+		<div id="cart-info" class="cart-info">Books in the cart: 0</div>
+	    <button id="del-from-card-btn" class="del-from-card-btn" onclick="delFromCart()">Delete in cart</button>
+	     <input type="number" id="min-price-input" placeholder="From 5.21">
+	     <div id="results-info"></div>
+	    <div class="filters">
+	    	<input type="text" id="search-input" placeholder="Search. . .">
+	    	<select id="category-filter">
+	    		<option value="All">All</option>
+	    		<option value="Rob Renzetti, Alex Hirsch">Rob Renzetti, Alex Hirsch</option>
+	    		<option value="Hyperion Avenue Books">Hyperion Avenue Books</option>
+	    		<option value="Rob Renzetti, Shane Houghton,Stephanie Ramirez">Rob Renzetti, Shane Houghton,Stephanie Ramirez</option>
+	    		<option value="Megan Shepherd">Megan Shepherd</option>
+	    		<option value="Tim Burton">Tim Burton</option>
+	    		<option value="Scott Cawthon and Kira Breed-Risley">Scott Cawthon and Kira Breed-Risley</option>
+	    		<option value="Jeff Kinney">Jeff Kinney</option>
+	    		<option value="Ryan North">Ryan North</option>
+	    	</select>
+	    </div>
+	<nav id="pages">
+		<ul>
+			<li><a href="index.html">Homepage</a></li>
+			<li><a href="catalog.html">Book catalog</a></li>
+			<li><a href="about.html">About</a></li>
+		</ul>
+	</nav>
+
+
+	</header>
+
+	<main>
+		<!-- Контейнер для карток -->
+		<div id="products-container" class="products-container">
+			<!-- Тут буде інфа картки з JS -->
+		</div>
+	</main>
+
+<footer>
+	<p>2025. Створено на курсі WEB PRO Уколова Марина</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
