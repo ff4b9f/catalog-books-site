@@ -155,7 +155,13 @@ main {
 
 /*стилі для index.html*/
 
-
+.cont {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 25px;
+	margin: 20px;
+}
 
 .header_index ul {
 	display: flex;
@@ -166,16 +172,16 @@ main {
 }
 
 #divv {
-	background: white;
-	box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.15); 
-	box-sizing: border-box;
-	margin: 150px auto;
-	max-width: 850px;
 	width: 100%;
-	min-height: 370px;
-	padding: 40px;
-	font-size: 18px;
+	max-width: 750px;
+	margin: 0 auto;
+	margin-top: 120px;
+	background: white;
+	box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+	border-radius: 10px;
+	padding: 55px;
 	text-align: center;
+	font-size: 18px;
 }
 
 
@@ -187,13 +193,14 @@ main {
 
 #divv h1{
 	color: orange;
+	margin-top: -10px;
 /*	font-family: fonttt;*/
+
 }
 
 .ind_footer {
 	width: 100%;
-	padding: 15.6px;
-	margin-top: 0;
+	margin-top: 2px;
 	box-sizing: border-box;
 }
 .books {
@@ -203,9 +210,8 @@ main {
 	text-align: center;
 	font-size: 17px;
 	box-sizing: border-box;
-
-	position: relative;
-	top: -662px;
+	height: 20%;
+    margin-top: -480px;
 }
 
 .books2 {
@@ -215,9 +221,9 @@ main {
 	text-align: center;
 	font-size: 17px;
 	box-sizing: border-box;
+	height: 20%;
+    margin-top: 135px;
 
-	position: relative;
-	top: -20px;
 }
 
 
@@ -226,20 +232,48 @@ main {
 /*ABOUT*/
 
 #divv2 {
-	position: absolute;
-	bottom: 320px;
-	left: 200px;
+	width: 100%;
+	max-width: 750px;
+	margin: 0 auto;
+	margin-top: 120px;
+
 	background: white;
-	box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.15); 
-	box-sizing: border-box;
+	box-shadow: 0 8px 12px rgba(0,0,0,0.15);
 	border-radius: 10px;
-	width: 850px;
-	height: 370px;
+	padding: 55px;
+	text-align: center;
 	font-size: 18px;
-	text-align: center; 
-	padding: 40px 60px;
 }
  
 #divv2 h1{
 	color: orange;
+}
+
+.ab_footer {
+	width: 100%;
+	margin-top: 2px;
+	box-sizing: border-box;
+}
+
+.books3 {
+	width: 100%;
+	background: #b6b6b8;
+	color: white;
+	text-align: center;
+	font-size: 17px;
+	box-sizing: border-box;
+	height: 20%;
+    margin-top: -480px;
+}
+
+.books4 {
+	width: 100%;
+	background: #b6b6b8;
+	color: white;
+	text-align: center;
+	font-size: 17px;
+	box-sizing: border-box;
+	height: 20%;
+    margin-top: 135px;
+
 }
