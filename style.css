@@ -4,19 +4,23 @@ body {
 	font-family: Arial;
 	display: flex;
 	flex-direction: column;
+		background-image: url(desk2.jpg);
+	background-size: 1000px;
 }
 
 header, footer {
 	background: #333333;
-	color: white;
+	color: #ebb998;
 	padding: 20px;
 	text-align: center;
+		background-image: url(wood.jpg);
+	background-size: 900px;
 
 }
 
 header a{
 	text-decoration: none;
-	color: orange;
+	color: #e0bd90;
 	font-size: 16px;
 }
 
@@ -34,7 +38,9 @@ main {
 }
 
 .product-card {
-	background: white;
+	background-color: rgba(0, 0, 0, 0.40);
+/*	background: black;*/
+	color: #fad9af;
 	box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15); 
 	box-sizing: border-box;
 	border-radius: 10px;
@@ -59,31 +65,62 @@ main {
   margin-bottom: 10px;
 }
 
+#min-price-input {
+    width: 50%;
+    max-width: 200px;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 5px;
+    border: 1.5px solid #ddd;
+    outline: none;
+    background: #fff;
+}
+
+#search-input {
+    width: 50%;
+    max-width: 200px;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 5px;
+    border: 1.5px solid #ddd;
+    outline: none;
+    background: #fff;
+}
+
+#category-filter {
+    width: 50%;
+    max-width: 200px;
+    padding: 6px 14px;
+    font-size: 13px;
+    border-radius: 5px;
+    border: 1.5px solid #ddd;
+    outline: none;
+    background: #fff;
+}
 
 .product-price {
 	font-weight: bold;
-	color: green;
+	color: #aae391;
 }
 
 .add-to-card-btn {
 	border: 0;
 	padding: 10px;
 	border-radius: 6px;
-	color: white;
-	background: orange;
+	color: #f5c08c;
+	background: rgba(0, 0, 0, 0.35);
 	cursor: pointer;
 	transition: background 0.3s ease, transform 0.25s ease;
 }
 
 .add-to-card-btn:hover {
-	background: #cc7a00;
 	transform: scale(1.06);
 }
 
 .cart-info {
 	margin: 10px;
 	font-size: 14px;
-	color: grey;
+	color: #edcb9f;
 
 }
 
@@ -91,14 +128,13 @@ main {
 	border: 0;
 	padding: 10px;
 	border-radius: 6px;
-	color: white;
-	background: #d16117;
+	color: #ebb998;
+	background:  rgba(0, 0, 0, 0.40);
 	cursor: pointer;
 	transition: background 0.3s ease, transform 0.25s ease;
 }
 
 .del-from-card-btn:hover {
-	background: #d62020;
 	transform: scale(1.06);
 }
 
@@ -106,7 +142,7 @@ main {
 	margin-top: 10px;
 	padding-bottom: 15px;
 	font-size: 14px;
-	color: grey;
+	color: #edcb9f;
 }
 
 @media(max-width: 599px){
@@ -125,12 +161,6 @@ main {
 		height: 26px;
 		font-size: 13px;
 		padding: 3px;
-
-		#divv {
-		width: 95%;
-		height: auto;
-		margin: 60px auto;
-	}
 }
 }
 /*#pages ul {
@@ -153,6 +183,46 @@ main {
     padding: 0;
 }
 
+#bookss {
+	color: #ebb998;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /*стилі для index.html*/
 
 .cont {
@@ -171,7 +241,50 @@ main {
 	padding: 0;
 }
 
+.header_index {
+	background-image: url(wood.jpg);
+	background-size: 900px;
+}
+/*
 #divv {
+	width: 100%;
+	max-width: 750px;
+	margin: 0 auto;
+	margin-top: 120px;
+	background-color: transparent;
+	box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+	border-radius: 10px;
+	padding: 55px;
+	text-align: center;
+	font-size: 18px;
+}*/
+
+
+@font-face {
+    font-family: "fnt";
+    src: url(fnt.ttf);
+}
+
+
+#hmpage{
+	color: #ebb998;
+	margin-top: 5px;
+/*	margin-top: 95px;*/
+
+}
+
+.ind_footer {
+	width: 100%;
+	position: absolute;
+	top: 90.5vh;
+	box-sizing: border-box;
+	background-image: url(wood.jpg);
+	background-size: 900px;
+	color: #ebb998;
+}
+
+
+#findd {
 	width: 100%;
 	max-width: 750px;
 	margin: 0 auto;
@@ -184,47 +297,139 @@ main {
 	font-size: 18px;
 }
 
-
-/*@font-face {
-    font-family: "fonttt";
-    src: url(fonttt.ttf);
-}*/
-
-
-#divv h1{
+#findd h1{
 	color: orange;
-	margin-top: -10px;
-/*	font-family: fonttt;*/
+}
+
+.advi {
+	transform: rotate(-5deg);
+	position: absolute;
+	top: 25vh;
+	right: 85vw;
+	width: 17vw;
+	max-width: 125px;
+	min-width: 65px;
+	transition: background 0.3s ease, transform 0.25s ease;
 
 }
 
-.ind_footer {
-	width: 100%;
-	margin-top: 2px;
-	box-sizing: border-box;
-}
-.books {
-	width: 100%;
-	background: #b6b6b8;
-	color: white;
-	text-align: center;
-	font-size: 17px;
-	box-sizing: border-box;
-	height: 20%;
-    margin-top: -480px;
-}
-
-.books2 {
-	width: 100%;
-	background: #b6b6b8;
-	color: white;
-	text-align: center;
-	font-size: 17px;
-	box-sizing: border-box;
-	height: 20%;
-    margin-top: 135px;
+.advi:hover {
+	transform: scale(1.1);
 
 }
+
+.advi2 {
+	position: absolute;
+	top: 32vh;
+	right: 80vw;
+	width: 7vw;
+	max-width: 120px;
+	min-width: 60px;
+	transform: rotate(10deg);
+	transition: transform 0.25s ease;
+}
+.advi2:hover {
+	transform: scale(1.1);
+
+}
+
+.fredd {
+	position: absolute;
+	top: 62vh;
+	right: 10vw;
+	width: 7vw;
+	max-width: 120px;
+	min-width: 60px;
+	transform: rotate(15deg);
+	transition: transform 0.25s ease;
+}
+.fredd:hover {
+	transform: scale(1.1);
+
+}
+
+.jr33 {
+	position: absolute;
+	top:65vh;
+	right: 80vw;
+	width: 17vw;
+	max-width: 150px;
+	min-width: 60px;
+	transform: rotate(-10deg);
+	transition: transform 0.25s ease;
+}
+.jr33:hover {
+	transform: scale(1.1);
+
+}
+
+@keyframes wobble {
+  0%   { transform: rotate(0deg); }
+  10%  { transform: rotate(-5deg); }
+  20%  { transform: rotate(5deg); }
+  30%  { transform: rotate(-3deg); }
+  40%  { transform: rotate(3deg); }
+  50%  { transform: rotate(-4deg); }
+  60%  { transform: rotate(4deg); }
+  70%  { transform: rotate(-2deg); }
+  80%  { transform: rotate(2deg); }
+  90%  { transform: rotate(-4deg); }
+  100% { transform: rotate(0deg); }
+}
+.they-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10vh;
+}
+
+.they{
+  width: 70vw;
+  max-width: 450px;
+  height: auto;
+}
+
+.they:hover {
+	transform: scale(1.1);
+	animation: wobble 3s cubic-bezier(.25,.8,.25,1) infinite;
+}
+#bdy {
+	background-image: url(desk2.jpg);
+	background-size: 1000px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -236,8 +441,9 @@ main {
 	max-width: 750px;
 	margin: 0 auto;
 	margin-top: 120px;
+	color: white;
 
-	background: white;
+	background-color: rgba(0, 0, 0, 0.40);
 	box-shadow: 0 8px 12px rgba(0,0,0,0.15);
 	border-radius: 10px;
 	padding: 55px;
@@ -251,29 +457,10 @@ main {
 
 .ab_footer {
 	width: 100%;
-	margin-top: 2px;
+	position: absolute;
+	top: 90.5vh;
 	box-sizing: border-box;
-}
-
-.books3 {
-	width: 100%;
-	background: #b6b6b8;
-	color: white;
-	text-align: center;
-	font-size: 17px;
-	box-sizing: border-box;
-	height: 20%;
-    margin-top: -480px;
-}
-
-.books4 {
-	width: 100%;
-	background: #b6b6b8;
-	color: white;
-	text-align: center;
-	font-size: 17px;
-	box-sizing: border-box;
-	height: 20%;
-    margin-top: 135px;
-
+	background-image: url(wood.jpg);
+	background-size: 900px;
+	color: #ebb998;
 }
