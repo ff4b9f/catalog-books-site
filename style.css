@@ -38,7 +38,7 @@ main {
 }
 
 .product-card {
-	background-color: rgba(0, 0, 0, 0.40);
+	background-color: rgba(0, 0, 0, 0.55);
 /*	background: black;*/
 	color: #fad9af;
 	box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15); 
@@ -100,6 +100,7 @@ main {
 
 .product-price {
 	font-weight: bold;
+	font-size: 20px;
 	color: #aae391;
 }
 
@@ -115,6 +116,10 @@ main {
 
 .add-to-card-btn:hover {
 	transform: scale(1.06);
+}
+
+.add-to-card-btn:active {
+  background: #7a5937;
 }
 
 .cart-info {
@@ -163,15 +168,7 @@ main {
 		padding: 3px;
 }
 }
-/*#pages ul {
-    display: flex;
-    gap: 20px;
-    list-style: none;
-    justify-content: center;
-    margin-top: 25px;
-    padding-bottom: -5px;
-}
-*/
+
 
 #pages ul {
     display: flex;
@@ -245,19 +242,6 @@ main {
 	background-image: url(wood.jpg);
 	background-size: 900px;
 }
-/*
-#divv {
-	width: 100%;
-	max-width: 750px;
-	margin: 0 auto;
-	margin-top: 120px;
-	background-color: transparent;
-	box-shadow: 0 8px 12px rgba(0,0,0,0.15);
-	border-radius: 10px;
-	padding: 55px;
-	text-align: center;
-	font-size: 18px;
-}*/
 
 
 @font-face {
