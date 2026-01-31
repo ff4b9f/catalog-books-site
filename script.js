@@ -217,7 +217,6 @@ function filterAndRender(){
 		const matchesText = searchText ==="" || title.includes(searchText) || description.includes(searchText);
 		const matchesCategory = selectedCategory === "All" || product.author === selectedCategory;
 		const matchesPrice = minPrice === "" || product.price >= Number(minPrice);
-//У мене трохи не вийшло, по мінімальній ціні шукається тільки коли я вибираю іншого автора, а потім All
 		return matchesText && matchesCategory && matchesPrice;
 	});
 	productsContainer.innerHTML = "";
